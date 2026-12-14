@@ -1,0 +1,4 @@
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/lychee-tools/.github/blob/main/SECURITY.md
+    about: Report vulnerabilities privately as the security policy describes. Do not open a public issue.
