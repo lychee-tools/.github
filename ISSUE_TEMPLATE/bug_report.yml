@@ -1,0 +1,62 @@
+name: Bug report
+description: Report behavior that differs from the documentation or from what you expect.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report vulnerabilities privately, as the [security policy](https://github.com/lychee-tools/.github/blob/main/SECURITY.md) describes, and not in a public issue.
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Before you start
+      options:
+        - label: I searched the existing issues and found no report of this bug.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: Affected package and version
+      description: The package name and version, or the commit, where you see the bug.
+      placeholder: "@lychee-tools/contract 0.2.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: Describe the bug and its impact.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: The smallest code or command sequence that shows the bug.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Node.js and npm versions, the operating system, and anything else that might matter.
+      placeholder: |
+        Node.js 24.x, npm 11.x, macOS or Linux
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error output
+      description: Paste relevant output. It is formatted as code automatically.
+      render: shell
